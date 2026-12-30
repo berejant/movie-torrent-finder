@@ -24,7 +24,7 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} \
     go build -trimpath -ldflags="-s -w" -o /out/server ./cmd/server
 
 # ---- runtime --------------------------------------------------------------
-FROM alpine:3.21
+FROM alpine:3.25
 
 # shadow provides usermod/groupmod for the PUID/PGID remap, su-exec drops
 # privileges, tzdata makes TZ work, ca-certificates lets us reach an HTTPS
