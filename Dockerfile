@@ -4,7 +4,7 @@
 # Pinned to the build machine's own architecture: Go cross-compiles to the
 # target itself, which is far faster than running the compiler under QEMU
 # emulation during a multi-arch build.
-FROM --platform=$BUILDPLATFORM golang:1.26-alpine AS build
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine AS build
 
 WORKDIR /src
 
